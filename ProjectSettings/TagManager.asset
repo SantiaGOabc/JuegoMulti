@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Suelo
+  - Personaje
+  - Arma
+  - Escalera
+  - Laser
+  - Fragmento
+  - hudPersonaje
+  - Enemigo
+  - Pared
+  - PuntoCamara
+  - Camara
+  - Enemigo2
+  - Nave
+  - Llave
+  - Puerta
+  - Restablecer
+  - Arma2
+  - Tuberia
+  - PowerUp
+  - Tienda
+  - Acha
+  - Enemigo3
+  - Enemigo4
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Mapa
+  - Water
+  - UI
+  - Suelo
+  - Enemigo
+  - Separador
+  - Personaje
+  - Muerte
+  - Caida
+  - Bala
+  - Tuberia
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: 6
+    uniqueID: 2427469991
+    locked: 0
